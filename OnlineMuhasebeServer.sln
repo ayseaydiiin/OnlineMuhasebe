@@ -1,0 +1,73 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{A607404A-10A6-4431-884A-19F911278F02}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{47BA31D1-3ED3-446E-8697-FD650A87279A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "External", "External", "{AA31CA34-15AF-4E1E-A895-B85A827C2B61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.Application", "OnlineMuhasebeServer.Application\OnlineMuhasebeServer.Application.csproj", "{1C6AB760-FE62-4E0B-8564-7292A944FB38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.Domain", "OnlineMuhasebeServer.Domain\OnlineMuhasebeServer.Domain.csproj", "{F8B054BD-E071-40F9-A0EF-E7165B8FDE92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.Infrasturcture", "OnlineMuhasebeServer.Infrasturcture\OnlineMuhasebeServer.Infrasturcture.csproj", "{4E0F1A2C-4323-4872-BD02-945545347DDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.Persistance", "OnlineMuhasebeServer.Persistance\OnlineMuhasebeServer.Persistance.csproj", "{D7A7D56F-6118-48A1-B5B0-81489D1DE85D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.Presentation", "OnlineMuhasebeServer.Presentation\OnlineMuhasebeServer.Presentation.csproj", "{39953AF8-F1E6-4B07-9061-215E2801B6AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineMuhasebeServer.WebApi", "OnlineMuhasebeServer.WebApi\OnlineMuhasebeServer.WebApi.csproj", "{3148F57A-37D1-4F1F-B769-CEC77E5835EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C6AB760-FE62-4E0B-8564-7292A944FB38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C6AB760-FE62-4E0B-8564-7292A944FB38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C6AB760-FE62-4E0B-8564-7292A944FB38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C6AB760-FE62-4E0B-8564-7292A944FB38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8B054BD-E071-40F9-A0EF-E7165B8FDE92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8B054BD-E071-40F9-A0EF-E7165B8FDE92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8B054BD-E071-40F9-A0EF-E7165B8FDE92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8B054BD-E071-40F9-A0EF-E7165B8FDE92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E0F1A2C-4323-4872-BD02-945545347DDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E0F1A2C-4323-4872-BD02-945545347DDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E0F1A2C-4323-4872-BD02-945545347DDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E0F1A2C-4323-4872-BD02-945545347DDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7A7D56F-6118-48A1-B5B0-81489D1DE85D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7A7D56F-6118-48A1-B5B0-81489D1DE85D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7A7D56F-6118-48A1-B5B0-81489D1DE85D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7A7D56F-6118-48A1-B5B0-81489D1DE85D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39953AF8-F1E6-4B07-9061-215E2801B6AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39953AF8-F1E6-4B07-9061-215E2801B6AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39953AF8-F1E6-4B07-9061-215E2801B6AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39953AF8-F1E6-4B07-9061-215E2801B6AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3148F57A-37D1-4F1F-B769-CEC77E5835EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3148F57A-37D1-4F1F-B769-CEC77E5835EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3148F57A-37D1-4F1F-B769-CEC77E5835EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3148F57A-37D1-4F1F-B769-CEC77E5835EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{47BA31D1-3ED3-446E-8697-FD650A87279A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AA31CA34-15AF-4E1E-A895-B85A827C2B61} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1C6AB760-FE62-4E0B-8564-7292A944FB38} = {47BA31D1-3ED3-446E-8697-FD650A87279A}
+		{F8B054BD-E071-40F9-A0EF-E7165B8FDE92} = {47BA31D1-3ED3-446E-8697-FD650A87279A}
+		{4E0F1A2C-4323-4872-BD02-945545347DDB} = {AA31CA34-15AF-4E1E-A895-B85A827C2B61}
+		{D7A7D56F-6118-48A1-B5B0-81489D1DE85D} = {AA31CA34-15AF-4E1E-A895-B85A827C2B61}
+		{39953AF8-F1E6-4B07-9061-215E2801B6AE} = {AA31CA34-15AF-4E1E-A895-B85A827C2B61}
+		{3148F57A-37D1-4F1F-B769-CEC77E5835EA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65BC00AB-BF03-487F-8A41-BF476FADEBBB}
+	EndGlobalSection
+EndGlobal
